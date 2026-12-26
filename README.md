@@ -105,6 +105,8 @@ The script asks for the switch and MQTT passwords, so they are not stored in it.
 - Log each event with a timestamp
 - Back up the switch configuration automatically
 
-## Author
+## Screen captures and photos
 
-Luis Ramirez
+- MQTT publish captured in Wireshark: the button press is sent unencrypted to the Mosquitto broker on TCP 1883.
+<img width="1788" height="260" alt="image" src="https://github.com/user-attachments/assets/2f3a468a-7fed-4484-acab-2f1385dbec6c" />
+
