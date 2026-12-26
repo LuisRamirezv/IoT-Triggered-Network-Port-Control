@@ -110,3 +110,6 @@ The script asks for the switch and MQTT passwords, so they are not stored in it.
 - MQTT publish captured in Wireshark: the button press is sent unencrypted to the Mosquitto broker on TCP 1883.
 <img width="1788" height="260" alt="image" src="https://github.com/user-attachments/assets/2f3a468a-7fed-4484-acab-2f1385dbec6c" />
 
+- This capture shows the communication between the Raspberry Pi Pico 2 W (192.168.1.107) and the Mosquito broker on my PC (192.168.1.100) over TCP port 1883. Each time the button is pressed, the Pico sends a MQTT Publish message to the topic serverroom/button. The broker's computer replies with a TCP ACK, confirming the data arrived. Then, the broker delivers the message to any script subscribed to that topic. Also the capture shows an ARP exchange, where the PC asks which MAC address belongs to the Pico's IP address.
+
+<img width="997" height="303" alt="Screenshot 2026-12-26 214914" src="https://github.com/user-attachments/assets/463a20a4-a75d-40c7-a2ed-2f889b952d97" />
