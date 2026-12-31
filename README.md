@@ -4,6 +4,8 @@
  
 [![Watch the video demo](https://img.youtube.com/vi/ZD8V-NSmHO0/hqdefault.jpg)](https://www.youtube.com/watch?v=ZD8V-NSmHO0)
 
+[Watch on YouTube](https://www.youtube.com/watch?v=ZD8V-NSmHO0)
+
 ## Project Overview
 
 A physical button on a Raspberry Pi Pico 2 W controls a port on a Cisco switch. Pressing the button sends an MQTT message over Wi-Fi, through a Cisco access point. A Python script receives it, logs into the switch over SSH and shuts down the server port (Fa0/4). Pressing again turns the port back on.
